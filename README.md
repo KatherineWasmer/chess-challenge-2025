@@ -14,7 +14,7 @@ Average centipawn loss (ACPL): A centipawn equals 1/100 of a pawn. This is a the
 
 **Round 1:** 17th place out of 56 teams (ACPL: 89.2) 
 
-**Round 2:** Did not qualify for the final tournament (Baseline ACPL = 71.9; I obtained a minimum ACPL of 84)
+**Round 2:** Did not qualify for the final tournament (Baseline ACPL = 71.9; I obtained a minimum ACPL of 84). I increased the data points from 10,000 to 20,000, fine-tuning with different layers. 
 
 You can download my best model from my [HuggingFace page](https://huggingface.co/kgwasmer/aicrowd-best-model). 
 
