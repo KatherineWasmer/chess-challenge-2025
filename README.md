@@ -18,6 +18,13 @@ Average centipawn loss (ACPL): A centipawn equals 1/100 of a pawn. This is a the
 
 You can download my best model from my [HuggingFace page](https://huggingface.co/kgwasmer/aicrowd-best-model). 
 
+♟️ PROJECT LIMITATIONS
+
+The key limitation to this project was that our models performed against Stockfish at Level 0, with depths varying from 1 to 5. The maximum depth is 20, which 
+returns the most accurate moves (I used this depth to label my data points). Therefore, both agents are susceptible to inaccuracies and blunders, making it impossible to quantify the actual ACPL. 
+
+Additionally, we could only use text-based input. How would the agent improve if multimodal data were available? One possible avenue is the use of vLLMs, which would enhance model accuracy through leveraging computer vision. 
+
 ### ♟️ Data 
 
 [**LiChess puzzles**](https://database.lichess.org/#puzzles): This data can be used to help train a model to recognize patterns, tactical motifs, and common moves in chess. 
