@@ -29,9 +29,7 @@ Additionally, we could only use text-based input. How would the agent improve if
 
 [**LiChess puzzles**](https://database.lichess.org/#puzzles): This data can be used to help train a model to recognize patterns, tactical motifs, and common moves in chess. 
 
-Within the data folder, you will find various subsets of the puzzle dataset, which consists of 5.6 million puzzles. However, this is computationally inefficient for training, so we only need a few thousand points. 
-
-**chess_data_10K.jsonl:** A sample of 10,000 model-response lines used for fine-tuning the data. I initially fine-tuned the model with 1,000 of the data points (only 0.01% of the data), getting an ACPL of 106. I tested to see if increasing the sample size would improve the model. Running my script for 10,000 data points took 30 minutes. Running my function on 500,000 data points (10% of the data) took 25 hours. 
+Within the data folder, you will find various subsets of the puzzle dataset, which consists of 5.6 million puzzles. However, this is computationally inefficient for training, so we only need a few thousand points. The total number of data points exceeds 19,000. 
 
 ### ♟️ Scripts 
 
